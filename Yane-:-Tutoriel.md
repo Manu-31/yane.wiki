@@ -1,6 +1,5 @@
 Dans ce tutoriel nous allons émuler le réseau suivant :
 
-host-A	=============	host-B
 ![A<->B](https://github.com/Manu-31/yane/blob/master/examples/tuto-1/tuto1-net.png)
 
 Celui-ci est composé de 2 hôtes (A et B) reliés par un simple lien.

@@ -4,7 +4,7 @@ Dans ce tutoriel nous allons émuler le réseau suivant :
 
 Celui-ci est composé de 2 hôtes (A et B) reliés par un simple lien.
 
-Vous pouvez récupérez le fichier yane.yml dans examples/tuto-1/yane.yml
+Vous pouvez touver le fichier `yane.yml` dans ke répertoire `examples/tuto-1`
 
 
 ## Créer le réseau

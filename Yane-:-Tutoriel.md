@@ -133,10 +133,45 @@ pour les mettre en place.
 Nous allons ici créer le réseau de la figure suivante.
 
 Le fichier de description de ce réseau est le suivant. Vous pourrez le trouver
-dans le répertoire examples/tuto-2
+dans le répertoire examples/bridge-1
 
 ```yaml
+network :
+  name: bridge-1
+  version: 1.0
+  hosts:
+    -
+      name: host-a
+      mode: netns
+    -
+      name: host-b
+      mode: netns
+    -
+      name: host-c
+      mode: netns
+  bridges :
+    -
+      name: jeff
+      interfaces: host-a:v0:192.168.1.1/24!host-b:v0:192.168.1.2/24!host-c:v0:192.168.1.3/24
+  consoles :
+    - all
+  dumpif :
+    - all
 ```
+
+   Les switch Ethernet sont donc définis dans une section ```bridges```. Chaque
+bridge est caractérisé par un nom.
+
+   La liste des équipements reliés à ses interfaces peut également être
+donnée, comme dans cet exemple, sous la forme ```if0!if1!...!ifn``` où chaque
+```ifk``` est de la forme ```h:i:a``` où ```h``` est un hôte (défini par ailleurs)
+```i``` est une interface sur ```h``` et ```a``` est l'adresse IPv4 à configurer
+sur l'interface ```i``` de ```h```.
+
+   Si l'on souhaite choisir les noms des interfaces du bridge, alors il ne faut pas
+utiliser l'option ```interfaces``` (qui choisit automatiquement les noms) mais les
+définir dans une section ```links```.
+
 
 # Ajouter des fichiers sur un hôte
 

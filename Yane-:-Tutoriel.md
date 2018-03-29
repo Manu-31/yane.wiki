@@ -122,6 +122,20 @@ network:
    Si nous lançons à nouveau une simulation, nous constatons que c'est
 bien docker qui est utilisé et non plus les netns.
 
+# Utiliser un switch Ethernet
+
+Pour relier entre elles plus de deux machine, `yane` permet d'utiliser des
+switch Ethernet. Ils sont nommés `bridge`, du nom de l'outil Linux utilisé
+pour les mettre en place.
+
+Nous allons ici créer le réseau de la figure suivante.
+
+Le fichier de description de ce réseau est le suivant. Vous pourrez le trouver
+dans le répertoire examples/tuto-2
+
+```yaml
+```
+
 # Ajouter des fichiers sur un hôte
 
 Si l'on souhaite démarrer un réseau avec plusieurs hôtes, il est

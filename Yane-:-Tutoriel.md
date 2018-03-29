@@ -132,6 +132,8 @@ pour les mettre en place.
 
 Nous allons ici créer le réseau de la figure suivante.
 
+![A,B,C](https://github.com/Manu-31/yane/blob/master/examples/bridge-1/bridge1.png)
+
 Le fichier de description de ce réseau est le suivant. Vous pourrez le trouver
 dans le répertoire examples/bridge-1
 

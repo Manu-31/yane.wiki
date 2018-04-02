@@ -138,19 +138,16 @@ network :
   version: 1.0
   hosts:
     - host-a
-      mode: netns
-    -
-      name: host-b
-      mode: netns
-    -
-      name: host-c
-      mode: netns
+    - host-b
+    - host-c
+
   bridges :
-    -
-      name: jeff
+    - jeff
       interfaces: host-a:v0:192.168.1.1/24!host-b:v0:192.168.1.2/24!host-c:v0:192.168.1.3/24
+
   consoles :
     - all
+
   dumpif :
     - all
 ```

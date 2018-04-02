@@ -22,7 +22,12 @@ docker :
       files: docker/%n:/
 ```
 
-Observons les différentes sections.
+Avant d'observer les différentes sections, détaillons les macros qui peuvent être utilisées
+
+# Les macro
+
+* ```%n``` est remplacé par le nom de l'hôte en cours de définition.
+
 
 # La section yane
 

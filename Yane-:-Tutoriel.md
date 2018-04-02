@@ -110,11 +110,9 @@ network:
   name: basic
   version: 1.0
   hosts:
-    -
-      name: host-a
+    - host-a
       mode: docker
-    -  
-      name: host-b
+    - host-b
       mode: docker
 ```
 

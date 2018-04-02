@@ -11,6 +11,16 @@ dans plusieurs sources, c'est la dernière qui l'emporte :
 * le fichier ```yane.yml``` du répertoire courant
 * les options de la ligne de commande.
 
+## Analyse du contenu de chaque source
+
+   Pour chaque source, le contenu est analysé dans l'ordre suivant. Cet ordre est
+important, en particulier pour l'utilisation des macros dans la définition des
+variables.
+
+* la section ```yane``` qui décrit les paramètres principaux du simulateur ;
+* la section ```network``` qui décrit le réseau dans sa globalité ;
+* la section ```hosts``` qui liste les hôtes.
+
 # Construction du réseau
 
 # Copie des fichiers

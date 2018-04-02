@@ -14,19 +14,16 @@ Vous pouvez touver le fichier `yane.yml` dans le répertoire `examples/tuto-1`
 Pour spécifier notre réseau à yane, nous utilisons YAML. Créons le fichier yane.yml dans lequel nous saisissons les lignes suivantes :
 
 ```yaml
+
 network:
   name: basic
   version: 1.0
   hosts:
-    -
-      name: host-a
-      mode: netns
-    -  
-      name: host-b
-      mode: netns
+    - host-a
+    - host-b
 ```
 
-Expliquons un peu ! Tout d'abord le réseau doit avoir un nom et une version. Ensuite nous définissons nos hôtes par un `name` et un `mode` grâce à la balise `hosts`. Vous pouvez spécifier autant d'hôtes que vous le voulez. Le `mode` fait référence à la technique de virtualisation utilisée pour cet hôte. Ici nous avons pris `netns`, mais nous aurions très bien pu prendre `docker`.
+Expliquons un peu ! Tout d'abord le réseau doit avoir un nom et une version. Ensuite nous définissons nos hôtes par un `name` et un `mode` grâce à la balise `hosts`. Vous pouvez spécifier autant d'hôtes que vous le voulez. La technique de virtualisation utilisée pour ces hôtes est `netns` (plus précisément, c'est celle configurée par défaut). Nous allons voir comment la changer.
 
 **Attention**: le YAML n'utilise aucunes tabulations pour l'indentation, veillez à utiliser des espaces.
 
@@ -142,8 +139,7 @@ network :
   name: bridge-1
   version: 1.0
   hosts:
-    -
-      name: host-a
+    - host-a
       mode: netns
     -
       name: host-b

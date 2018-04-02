@@ -26,10 +26,17 @@ Avant d'observer les différentes sections, détaillons les macros qui peuvent �
 
 # Les macro
 
+   Les macros suivantes sont définies 
+
 * ```%n``` est remplacé par le nom de l'hôte en cours de définition ;
 * ```%m``` est remplacé par le mode de l'hôte en cours de définition (```ntens```ou ```docker```) ;
 * ```%N``` est remplacé par le nom du réseau en cours de définition ;
 * ```%v``` est remplacé par la version du réseau en cours de définition.
+
+   Chaque macro peut être utilisée dans le nom d'une variable. Les variables sont initialisées
+dans un certain ordre, et les substitutions ne peuvent se faire que si elles respectent cet
+ordre. Par exemple le nom est analysé avant le mode, donc le nom ne peut pas être défini avec
+la macro ```%m```.
 
 # La section yane
 

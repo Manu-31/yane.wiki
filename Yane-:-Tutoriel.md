@@ -165,14 +165,3 @@ sur l'interface ```i``` de ```h```.
 utiliser l'option ```interfaces``` (qui choisit automatiquement les noms) mais les
 définir dans une section ```links```.
 
-
-# Ajouter des fichiers sur un hôte
-
-Si l'on souhaite démarrer un réseau avec plusieurs hôtes, il est
-légitime de vouloir que chacun dispose d'une configuration
-différente. Le nom fournit à la descritpion de l'hôte et les adresses
-IP attribuées à la création des liens sont un premier outil.
-
-   S'il n'est pas suffisant, des fichiers de configuration peuvent
-être spécifiés qui seront copiés au sein d'un hôte avant son
-démarrage.

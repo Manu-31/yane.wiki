@@ -1,8 +1,8 @@
 # Introduction
 
-La configuration de ```yane``` se fait au travers d'un fichier ```yaml``` nommé ```yane-config.yml```.
+La configuration de ```yane``` se fait au travers d'un fichier ```yaml``` nommé ```yane-config.yml```. Attention, le parser yaml utilisé dans yane est très primitif, il ne tolère aucune subtilité. Il est donc important de respecter scrupuleusement la syntaxe.
 
-Il contient par exemple les lignes suivantes:
+Le fichier de configuration contient par exemple les lignes suivantes:
 
 ```yaml
 yane :
@@ -38,4 +38,12 @@ Cette section permet de décrire la configuration d'un hôte, quel que soit son 
 
 # La section netns
 
+C'est le paramétrage des hôtes de type ```netns```, elle peut contenir les éléments suivants
+
+* ```files``` définit les fichiers à recopier dans un hôte avant son boot.
+
 # La section docker
+
+Pour paramétrer les hôtes de type ```docker```, les options suivantes sont disponibles :+1: 
+
+* ```image``` définit le nom de l'image par défaut.

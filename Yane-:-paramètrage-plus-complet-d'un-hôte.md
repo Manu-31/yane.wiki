@@ -72,3 +72,23 @@ Ainsi, si vous lancez la simulation, vous trouverez dans chaque hôte un fichier
 différent, permettant de nommer les deux machines.
 
 # Lancement d'un script au démarrage
+
+Cette option permet d'exécuter une commande sur un hôte après le démarrage de cet
+hôte. Elle se configure par une option ```init : cmd```.
+
+Naturellement, la commande ```cmd``` doit être exécutable dans l'hôte en question.
+
+À tire d'exemple, le fichier de configuration par défaut stipule
+
+```yaml
+netns :
+  default:
+    -
+      init: /etc/yane-guest-init %n
+```
+
+   Ainsi c'est le fichier ```/etc/yane-guest-init```, s'il existe, qui est lancé au
+démarrage d'un ```netns```.
+
+   Dans le répertoire ```examples/netnsetc``` un fichier ```rt-a/etc/yane-guest-init``` a été
+créé. Vous pouvez l'observer et vérifier le bon fonctionnement.

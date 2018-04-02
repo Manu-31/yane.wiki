@@ -26,8 +26,10 @@ Avant d'observer les différentes sections, détaillons les macros qui peuvent �
 
 # Les macro
 
-* ```%n``` est remplacé par le nom de l'hôte en cours de définition.
-
+* ```%n``` est remplacé par le nom de l'hôte en cours de définition ;
+* ```%m``` est remplacé par le mode de l'hôte en cours de définition (```ntens```ou ```docker```) ;
+* ```%N``` est remplacé par le nom du réseau en cours de définition ;
+* ```%v``` est remplacé par la version du réseau en cours de définition.
 
 # La section yane
 
